@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Noise Energy Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🔊 Noise Energy to converts Electricity Dashboard</h1>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Noise Level</h3>
+            <p id="noise">0 dB</p>
+        </div>
+
+        <div class="card">
+            <h3>Voltage Generated</h3>
+            <p id="voltage">0 V</p>
+        </div>
+
+        <div class="card">
+            <h3>Power Output</h3>
+            <p id="power">0 W</p>
+        </div>
+    </div>
+
+    <canvas id="chart"></canvas>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
